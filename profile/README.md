@@ -1,33 +1,35 @@
 # Kitura
 
-Kitura is a Swift server-side ecosystem originally developed during the IBM / Swift@IBM era.
+Kitura is a Swift server-side ecosystem with a long history in the Swift community.
 
-The project played an important role in the early history of server-side Swift, providing web framework components, networking packages, authentication integrations, database support, templating, documentation, and related tooling for building Swift services.
+Originally developed during the IBM / Swift@IBM era, Kitura helped establish server-side Swift as a practical option for building web services, APIs, middleware, networking components, authentication integrations, database tooling, templating, documentation, and related infrastructure.
 
 ## Current Status
 
-Kitura is currently undergoing a community-led revival.
+Kitura remains available and maintained by the community.
 
-The existing repositories contain a mixture of historical code, older infrastructure, and packages that may or may not still make sense in the modern Swift ecosystem. As part of the revival, the maintainers are reviewing each repository carefully before deciding whether it should be modernized, rewritten, merged into another package, or sunset.
+In recent years, development has been intentionally low-and-slow: keeping the ecosystem accessible, preserving the historical work, and handling maintenance as capacity allowed. The project is now entering a more active modernization phase.
 
-Legacy history will remain preserved. Older releases, tags, branches, and license terms continue to matter and will be handled transparently.
+The existing repositories contain a mix of stable historical packages, older infrastructure, and components that need review against the current Swift ecosystem. Maintainers are evaluating each repository carefully before deciding whether it should continue as-is, be modernized, be rewritten, be merged into another package, or be retired with clear guidance.
 
-## Rebirth in Progress
+## Modernization in Progress
 
-The revival effort is focused on building a modern, maintainable Kitura ecosystem for today's Swift.
+The current effort is focused on making Kitura easier to understand, maintain, contribute to, and use with contemporary Swift.
 
-The work includes:
+This work includes:
 
 - repository-by-repository review;
 - migration from older CI infrastructure to GitHub Actions;
 - clear handling of legacy licensing and history;
 - modernization or clean rewrites where appropriate;
-- retirement of obsolete packages;
+- retirement of packages that are no longer useful in today's Swift ecosystem;
 - stronger automated quality checks;
 - DocC-based documentation;
 - updated examples, tutorials, and sample projects;
-- a renewed public website once the revived ecosystem is ready.
+- a refreshed public website once the modernized ecosystem is ready.
 
-Until this work is complete, please treat individual repositories as being under review unless their README states otherwise.
+Older releases, tags, branches, and license terms remain part of Kitura's history and will continue to be handled transparently.
 
-Kitura's history is staying visible. Its future is being rebuilt deliberately.
+Until the modernization work is complete, please treat individual repositories as being under active review unless their README states otherwise.
+
+Kitura's history remains visible. Its next chapter is being built deliberately.
